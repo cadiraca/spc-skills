@@ -1,0 +1,18 @@
+identifier: mm-materials-management
+versionLabel: "1.0.0"
+owner: spc-skills
+tags:
+  - mm
+  - s4hana-2025
+  - materials-management
+  - procurement
+  - inventory
+  - process-guide
+lastReviewed: 2026-06-19
+sources:
+  - SAP S/4HANA 2025 Application Help — Materials Management
+  - SAP Fiori Apps Reference Library — MM
+relatedSkills:
+  - fi-financial-accounting
+  - pp-production-planning
+  - sd-sales-distribution

@@ -1,0 +1,18 @@
+identifier: sd-sales-distribution
+versionLabel: "1.0.0"
+owner: spc-skills
+tags:
+  - sd
+  - s4hana-2025
+  - sales-distribution
+  - order-to-cash
+  - pricing
+  - process-guide
+lastReviewed: 2026-06-19
+sources:
+  - SAP S/4HANA 2025 Application Help — Sales
+  - SAP Fiori Apps Reference Library — SD
+relatedSkills:
+  - fi-financial-accounting
+  - mm-materials-management
+  - pp-production-planning

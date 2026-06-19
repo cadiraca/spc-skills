@@ -1,0 +1,17 @@
+identifier: fi-financial-accounting
+versionLabel: "1.0.0"
+owner: spc-skills
+tags:
+  - fi
+  - s4hana-2025
+  - financial-accounting
+  - universal-journal
+  - process-guide
+lastReviewed: 2026-06-19
+sources:
+  - SAP S/4HANA 2025 Application Help — Financial Accounting
+  - SAP Fiori Apps Reference Library — Finance
+relatedSkills:
+  - mm-materials-management
+  - sd-sales-distribution
+  - pp-production-planning

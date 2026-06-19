@@ -1,0 +1,18 @@
+identifier: pp-production-planning
+versionLabel: "1.0.0"
+owner: spc-skills
+tags:
+  - pp
+  - s4hana-2025
+  - production-planning
+  - shop-floor-control
+  - mrp-live
+  - process-guide
+lastReviewed: 2026-06-19
+sources:
+  - SAP S/4HANA 2025 Application Help — Production Planning
+  - SAP Fiori Apps Reference Library — PP
+relatedSkills:
+  - fi-financial-accounting
+  - mm-materials-management
+  - sd-sales-distribution
